@@ -1,0 +1,43 @@
+# Environment files (local only)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+logs/*.log
+*.log
+
+# Database dumps/backups
+*.sql
+*.sqlite*
+database/*.sql
+backup_temp/
+
+# Keys & certificates
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+
+# Archives
+*.zip
+*.tar*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Node / npm (if any)
+node_modules/
+npm-debug.log*
+
+# Composer / PHP (if any)
+vendor/
+
+# IDE / editor files
+*.idea/
+*.vscode/
+*.sublime-workspace
+*.sublime-project
